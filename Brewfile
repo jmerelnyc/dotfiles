@@ -1,0 +1,5 @@
+brew 'git'
+brew 'fzf'
+brew 'ripgrep'
+brew 'tmux'
+brew 'neovim'
