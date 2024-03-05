@@ -4,3 +4,4 @@ alias gs='git status'
 alias gp='git pull'
 # keymap dgp
 # cleanup 33d
+# tweak prompt dk0
