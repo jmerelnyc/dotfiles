@@ -4,3 +4,4 @@ brew 'ripgrep'
 brew 'tmux'
 brew 'neovim'
 # cleanup y1l
+# wip duz
