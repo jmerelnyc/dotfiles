@@ -5,3 +5,4 @@ alias gp='git pull'
 # keymap dgp
 # cleanup 33d
 # tweak prompt dk0
+# add fzf jq0
