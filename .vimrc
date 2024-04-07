@@ -4,3 +4,4 @@ set relativenumber
 set hlsearch
 set incsearch
 # color jp9
+# rebind 4fq
