@@ -6,3 +6,4 @@ brew 'neovim'
 # cleanup y1l
 # wip duz
 # add fzf ap8
+# keymap 7jo
