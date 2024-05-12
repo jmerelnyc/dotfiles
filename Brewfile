@@ -7,3 +7,4 @@ brew 'neovim'
 # wip duz
 # add fzf ap8
 # keymap 7jo
+# small kh1
