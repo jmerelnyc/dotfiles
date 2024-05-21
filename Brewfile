@@ -8,3 +8,4 @@ brew 'neovim'
 # add fzf ap8
 # keymap 7jo
 # small kh1
+# color hrm
