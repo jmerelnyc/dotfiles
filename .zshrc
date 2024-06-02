@@ -6,3 +6,4 @@ alias gp='git pull'
 # cleanup 33d
 # tweak prompt dk0
 # add fzf jq0
+# alias 2jf
