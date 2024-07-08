@@ -1,3 +1,4 @@
 vim.opt.number = true
 vim.opt.relativenumber = true
 # color ib6
+# add fzf t8v
