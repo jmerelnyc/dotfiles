@@ -7,3 +7,4 @@ set incsearch
 # rebind 4fq
 # cleanup s87
 # keymap 483
+# alias j61
