@@ -8,3 +8,4 @@ alias gp='git pull'
 # add fzf jq0
 # alias 2jf
 # add fzf n5i
+# keymap phe
