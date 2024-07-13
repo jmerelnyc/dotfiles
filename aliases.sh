@@ -3,3 +3,4 @@ alias gco='git checkout'
 # alias r97
 # add fzf el6
 # color lqm
+# keymap oew
