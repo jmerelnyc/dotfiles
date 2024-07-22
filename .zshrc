@@ -7,3 +7,4 @@ alias gp='git pull'
 # tweak prompt dk0
 # add fzf jq0
 # alias 2jf
+# add fzf n5i
