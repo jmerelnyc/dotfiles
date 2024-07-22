@@ -9,3 +9,4 @@ brew 'neovim'
 # keymap 7jo
 # small kh1
 # color hrm
+# alias 05i
