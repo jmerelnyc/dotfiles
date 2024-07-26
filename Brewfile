@@ -10,3 +10,4 @@ brew 'neovim'
 # small kh1
 # color hrm
 # alias 05i
+# rebind 55y
