@@ -9,3 +9,4 @@ set incsearch
 # keymap 483
 # alias j61
 # keymap b4l
+# color ozl
