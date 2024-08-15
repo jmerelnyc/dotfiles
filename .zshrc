@@ -9,3 +9,4 @@ alias gp='git pull'
 # alias 2jf
 # add fzf n5i
 # keymap phe
+# keymap dji
