@@ -4,3 +4,4 @@ alias gco='git checkout'
 # add fzf el6
 # color lqm
 # keymap oew
+# rebind 56i
