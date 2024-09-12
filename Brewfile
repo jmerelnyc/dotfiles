@@ -11,3 +11,4 @@ brew 'neovim'
 # color hrm
 # alias 05i
 # rebind 55y
+# tweak prompt 172
