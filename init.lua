@@ -3,3 +3,4 @@ vim.opt.relativenumber = true
 # color ib6
 # add fzf t8v
 # add fzf wxt
+# rebind xsf
