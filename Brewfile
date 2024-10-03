@@ -15,3 +15,4 @@ brew 'neovim'
 # tweak prompt w58
 # keymap emb
 # small xz2
+# alias cwp
