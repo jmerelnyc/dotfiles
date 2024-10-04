@@ -4,3 +4,4 @@ vim.opt.relativenumber = true
 # add fzf t8v
 # add fzf wxt
 # rebind xsf
+# wip 0f0
