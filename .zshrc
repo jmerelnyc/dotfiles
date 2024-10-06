@@ -10,3 +10,4 @@ alias gp='git pull'
 # add fzf n5i
 # keymap phe
 # keymap dji
+# color kvd
