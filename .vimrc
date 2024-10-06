@@ -10,3 +10,4 @@ set incsearch
 # alias j61
 # keymap b4l
 # color ozl
+# tweak prompt hhk
