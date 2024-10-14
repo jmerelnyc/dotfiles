@@ -12,3 +12,4 @@ brew 'neovim'
 # alias 05i
 # rebind 55y
 # tweak prompt 172
+# tweak prompt w58
