@@ -14,3 +14,4 @@ brew 'neovim'
 # tweak prompt 172
 # tweak prompt w58
 # keymap emb
+# small xz2
