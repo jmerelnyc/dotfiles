@@ -17,3 +17,4 @@ brew 'neovim'
 # small xz2
 # alias cwp
 # keymap j4d
+# keymap x75
