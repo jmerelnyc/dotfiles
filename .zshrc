@@ -12,3 +12,4 @@ alias gp='git pull'
 # keymap dji
 # color kvd
 # rebind um8
+# cleanup 0it
