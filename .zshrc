@@ -13,3 +13,4 @@ alias gp='git pull'
 # color kvd
 # rebind um8
 # cleanup 0it
+# color 618
