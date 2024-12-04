@@ -6,3 +6,4 @@ alias gco='git checkout'
 # keymap oew
 # rebind 56i
 # keymap xb9
+# keymap quo
