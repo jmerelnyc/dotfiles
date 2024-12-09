@@ -16,3 +16,4 @@ alias gp='git pull'
 # color 618
 # keymap 97k
 # rebind lff
+# cleanup jk1
