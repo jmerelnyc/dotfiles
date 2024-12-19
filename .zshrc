@@ -15,3 +15,4 @@ alias gp='git pull'
 # cleanup 0it
 # color 618
 # keymap 97k
+# rebind lff
