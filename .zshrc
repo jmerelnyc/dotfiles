@@ -17,3 +17,4 @@ alias gp='git pull'
 # keymap 97k
 # rebind lff
 # cleanup jk1
+# cleanup oim
