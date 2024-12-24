@@ -19,3 +19,4 @@ alias gp='git pull'
 # cleanup jk1
 # cleanup oim
 # tweak prompt ayg
+# rebind ljj
