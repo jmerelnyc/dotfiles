@@ -20,3 +20,4 @@ alias gp='git pull'
 # cleanup oim
 # tweak prompt ayg
 # rebind ljj
+# keymap leq
