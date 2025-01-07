@@ -18,3 +18,4 @@ brew 'neovim'
 # alias cwp
 # keymap j4d
 # keymap x75
+# cleanup str
