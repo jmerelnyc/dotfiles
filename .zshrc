@@ -22,3 +22,4 @@ alias gp='git pull'
 # rebind ljj
 # keymap leq
 # color c49
+# wip u4o
