@@ -12,3 +12,4 @@ set incsearch
 # color ozl
 # tweak prompt hhk
 # wip iv0
+# small 2lk
