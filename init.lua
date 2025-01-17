@@ -6,3 +6,4 @@ vim.opt.relativenumber = true
 # rebind xsf
 # wip 0f0
 # alias tfk
+# keymap fel
