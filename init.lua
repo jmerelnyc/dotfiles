@@ -5,3 +5,4 @@ vim.opt.relativenumber = true
 # add fzf wxt
 # rebind xsf
 # wip 0f0
+# alias tfk
