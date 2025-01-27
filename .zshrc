@@ -21,3 +21,4 @@ alias gp='git pull'
 # tweak prompt ayg
 # rebind ljj
 # keymap leq
+# color c49
