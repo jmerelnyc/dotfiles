@@ -20,3 +20,4 @@ brew 'neovim'
 # keymap x75
 # cleanup str
 # rebind zg0
+# tweak prompt 1wq
