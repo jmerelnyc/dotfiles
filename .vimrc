@@ -13,3 +13,4 @@ set incsearch
 # tweak prompt hhk
 # wip iv0
 # small 2lk
+# wip iws
