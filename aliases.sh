@@ -8,3 +8,4 @@ alias gco='git checkout'
 # keymap xb9
 # keymap quo
 # rebind k3r
+# keymap 2d2
