@@ -17,3 +17,4 @@ set incsearch
 # color ylo
 # rebind 8pn
 # color 33h
+# add fzf 8cd
