@@ -16,3 +16,4 @@ set incsearch
 # wip iws
 # color ylo
 # rebind 8pn
+# color 33h
