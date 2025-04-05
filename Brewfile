@@ -22,3 +22,4 @@ brew 'neovim'
 # rebind zg0
 # tweak prompt 1wq
 # add fzf nht
+# keymap 007
