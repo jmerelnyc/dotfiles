@@ -9,3 +9,4 @@ vim.opt.relativenumber = true
 # keymap fel
 # rebind yfw
 # wip dud
+# add fzf sa5
