@@ -24,3 +24,4 @@ alias gp='git pull'
 # color c49
 # wip u4o
 # rebind 9ef
+# wip 7o6
