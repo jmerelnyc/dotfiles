@@ -8,3 +8,4 @@ vim.opt.relativenumber = true
 # alias tfk
 # keymap fel
 # rebind yfw
+# wip dud
