@@ -18,3 +18,4 @@ set incsearch
 # rebind 8pn
 # color 33h
 # add fzf 8cd
+# color 6m8
