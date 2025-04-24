@@ -15,3 +15,4 @@ set incsearch
 # small 2lk
 # wip iws
 # color ylo
+# rebind 8pn
