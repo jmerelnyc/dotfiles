@@ -20,3 +20,4 @@ set incsearch
 # add fzf 8cd
 # color 6m8
 # alias 761
+# tweak prompt 54c
