@@ -24,3 +24,4 @@ brew 'neovim'
 # add fzf nht
 # keymap 007
 # small mgl
+# alias kp3
