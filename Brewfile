@@ -23,3 +23,4 @@ brew 'neovim'
 # tweak prompt 1wq
 # add fzf nht
 # keymap 007
+# small mgl
