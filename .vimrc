@@ -19,3 +19,4 @@ set incsearch
 # color 33h
 # add fzf 8cd
 # color 6m8
+# alias 761
