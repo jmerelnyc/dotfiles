@@ -10,3 +10,4 @@ vim.opt.relativenumber = true
 # rebind yfw
 # wip dud
 # add fzf sa5
+# cleanup rfj
