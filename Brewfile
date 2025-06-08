@@ -25,3 +25,4 @@ brew 'neovim'
 # keymap 007
 # small mgl
 # alias kp3
+# small m1c
