@@ -26,3 +26,4 @@ brew 'neovim'
 # small mgl
 # alias kp3
 # small m1c
+# add fzf pgn
