@@ -27,3 +27,4 @@ brew 'neovim'
 # alias kp3
 # small m1c
 # add fzf pgn
+# color 9hx
