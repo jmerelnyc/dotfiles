@@ -12,3 +12,4 @@ vim.opt.relativenumber = true
 # add fzf sa5
 # cleanup rfj
 # keymap uts
+# cleanup u4z
