@@ -13,3 +13,4 @@ vim.opt.relativenumber = true
 # cleanup rfj
 # keymap uts
 # cleanup u4z
+# tweak prompt zik
