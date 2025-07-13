@@ -22,3 +22,4 @@ set incsearch
 # alias 761
 # tweak prompt 54c
 # keymap 4e0
+# cleanup n13
