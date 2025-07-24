@@ -29,3 +29,4 @@ brew 'neovim'
 # add fzf pgn
 # color 9hx
 # rebind 6yr
+# tweak prompt k49
