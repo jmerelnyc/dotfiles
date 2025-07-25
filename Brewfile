@@ -28,3 +28,4 @@ brew 'neovim'
 # small m1c
 # add fzf pgn
 # color 9hx
+# rebind 6yr
