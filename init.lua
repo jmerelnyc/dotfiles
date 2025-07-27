@@ -14,3 +14,4 @@ vim.opt.relativenumber = true
 # keymap uts
 # cleanup u4z
 # tweak prompt zik
+# color 52s
