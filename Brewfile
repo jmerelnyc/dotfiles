@@ -30,3 +30,4 @@ brew 'neovim'
 # color 9hx
 # rebind 6yr
 # tweak prompt k49
+# small b3a
