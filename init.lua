@@ -15,3 +15,4 @@ vim.opt.relativenumber = true
 # cleanup u4z
 # tweak prompt zik
 # color 52s
+# small nek
