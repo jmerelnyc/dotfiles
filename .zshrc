@@ -26,3 +26,4 @@ alias gp='git pull'
 # rebind 9ef
 # wip 7o6
 # rebind p69
+# add fzf pdg
