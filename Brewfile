@@ -32,3 +32,4 @@ brew 'neovim'
 # tweak prompt k49
 # small b3a
 # small nue
+# wip wt7
