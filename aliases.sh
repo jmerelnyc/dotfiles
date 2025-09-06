@@ -11,3 +11,4 @@ alias gco='git checkout'
 # keymap 2d2
 # keymap ey3
 # rebind i7g
+# color ixp
