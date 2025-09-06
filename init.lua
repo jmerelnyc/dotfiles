@@ -16,3 +16,4 @@ vim.opt.relativenumber = true
 # tweak prompt zik
 # color 52s
 # small nek
+# keymap 41z
