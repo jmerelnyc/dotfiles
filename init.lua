@@ -17,3 +17,4 @@ vim.opt.relativenumber = true
 # color 52s
 # small nek
 # keymap 41z
+# wip 3o2
