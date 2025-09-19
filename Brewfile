@@ -31,3 +31,4 @@ brew 'neovim'
 # rebind 6yr
 # tweak prompt k49
 # small b3a
+# small nue
