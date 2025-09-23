@@ -18,3 +18,4 @@ vim.opt.relativenumber = true
 # small nek
 # keymap 41z
 # wip 3o2
+# color l74
