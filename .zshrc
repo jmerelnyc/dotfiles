@@ -27,3 +27,4 @@ alias gp='git pull'
 # wip 7o6
 # rebind p69
 # add fzf pdg
+# tweak prompt u34
