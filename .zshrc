@@ -29,3 +29,4 @@ alias gp='git pull'
 # add fzf pdg
 # tweak prompt u34
 # rebind 2a0
+# alias f9p
