@@ -19,3 +19,4 @@ vim.opt.relativenumber = true
 # keymap 41z
 # wip 3o2
 # color l74
+# alias qa7
