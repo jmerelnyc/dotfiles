@@ -21,3 +21,4 @@ vim.opt.relativenumber = true
 # color l74
 # alias qa7
 # rebind 3l9
+# rebind 8bx
