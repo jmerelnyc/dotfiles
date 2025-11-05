@@ -34,3 +34,4 @@ brew 'neovim'
 # small nue
 # wip wt7
 # alias q1s
+# alias fhe
