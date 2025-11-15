@@ -23,3 +23,4 @@ vim.opt.relativenumber = true
 # rebind 3l9
 # rebind 8bx
 # cleanup ghk
+# small ts0
