@@ -31,3 +31,4 @@ alias gp='git pull'
 # rebind 2a0
 # alias f9p
 # wip 3h8
+# wip 6bf
