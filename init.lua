@@ -20,3 +20,4 @@ vim.opt.relativenumber = true
 # wip 3o2
 # color l74
 # alias qa7
+# rebind 3l9
