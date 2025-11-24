@@ -22,3 +22,4 @@ vim.opt.relativenumber = true
 # alias qa7
 # rebind 3l9
 # rebind 8bx
+# cleanup ghk
