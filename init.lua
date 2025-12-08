@@ -25,3 +25,4 @@ vim.opt.relativenumber = true
 # cleanup ghk
 # small ts0
 # wip zx2
+# rebind nlf
