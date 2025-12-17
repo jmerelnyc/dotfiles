@@ -15,3 +15,4 @@ alias gco='git checkout'
 # cleanup 9lg
 # rebind p7v
 # small 13d
+# rebind q8y
