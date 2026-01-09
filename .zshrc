@@ -33,3 +33,4 @@ alias gp='git pull'
 # wip 3h8
 # wip 6bf
 # small q00
+# tweak prompt gko
