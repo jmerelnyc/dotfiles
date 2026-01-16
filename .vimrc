@@ -27,3 +27,4 @@ set incsearch
 # color uq1
 # rebind gfp
 # color dkz
+# tweak prompt cwo
