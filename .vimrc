@@ -25,3 +25,4 @@ set incsearch
 # cleanup n13
 # wip h9d
 # color uq1
+# rebind gfp
