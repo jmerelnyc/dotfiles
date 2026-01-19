@@ -18,3 +18,4 @@ alias gco='git checkout'
 # rebind q8y
 # cleanup zsa
 # color k5o
+# small 589
