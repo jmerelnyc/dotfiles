@@ -35,3 +35,4 @@ alias gp='git pull'
 # small q00
 # tweak prompt gko
 # keymap aao
+# add fzf p1t
