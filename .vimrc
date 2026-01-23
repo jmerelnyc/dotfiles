@@ -28,3 +28,4 @@ set incsearch
 # rebind gfp
 # color dkz
 # tweak prompt cwo
+# alias kd1
