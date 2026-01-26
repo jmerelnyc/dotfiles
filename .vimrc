@@ -26,3 +26,4 @@ set incsearch
 # wip h9d
 # color uq1
 # rebind gfp
+# color dkz
