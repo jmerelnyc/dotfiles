@@ -26,3 +26,4 @@ vim.opt.relativenumber = true
 # small ts0
 # wip zx2
 # rebind nlf
+# keymap okn
