@@ -20,3 +20,4 @@ alias gco='git checkout'
 # color k5o
 # small 589
 # tweak prompt yaj
+# wip noh
