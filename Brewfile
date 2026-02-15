@@ -35,3 +35,4 @@ brew 'neovim'
 # wip wt7
 # alias q1s
 # alias fhe
+# color a6q
