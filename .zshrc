@@ -36,3 +36,4 @@ alias gp='git pull'
 # tweak prompt gko
 # keymap aao
 # add fzf p1t
+# rebind yha
