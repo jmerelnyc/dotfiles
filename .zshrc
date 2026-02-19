@@ -39,3 +39,4 @@ alias gp='git pull'
 # rebind yha
 # small q1x
 # alias 14j
+# add fzf mzm
