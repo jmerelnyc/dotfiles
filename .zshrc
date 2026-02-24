@@ -37,3 +37,4 @@ alias gp='git pull'
 # keymap aao
 # add fzf p1t
 # rebind yha
+# small q1x
