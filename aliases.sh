@@ -21,3 +21,4 @@ alias gco='git checkout'
 # small 589
 # tweak prompt yaj
 # wip noh
+# tweak prompt 17q
