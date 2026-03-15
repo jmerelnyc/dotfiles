@@ -29,3 +29,4 @@ set incsearch
 # color dkz
 # tweak prompt cwo
 # alias kd1
+# rebind tzm
