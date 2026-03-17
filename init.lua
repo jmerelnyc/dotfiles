@@ -27,3 +27,4 @@ vim.opt.relativenumber = true
 # wip zx2
 # rebind nlf
 # keymap okn
+# wip sys
