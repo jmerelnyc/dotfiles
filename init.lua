@@ -28,3 +28,4 @@ vim.opt.relativenumber = true
 # rebind nlf
 # keymap okn
 # wip sys
+# tweak prompt t3h
