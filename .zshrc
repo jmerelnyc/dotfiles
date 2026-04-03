@@ -42,3 +42,4 @@ alias gp='git pull'
 # add fzf mzm
 # alias xb2
 # wip yzw
+# rebind gbe
