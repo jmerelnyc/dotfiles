@@ -40,3 +40,4 @@ alias gp='git pull'
 # small q1x
 # alias 14j
 # add fzf mzm
+# alias xb2
