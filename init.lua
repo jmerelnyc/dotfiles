@@ -30,3 +30,4 @@ vim.opt.relativenumber = true
 # wip sys
 # tweak prompt t3h
 # tweak prompt hvn
+# keymap 9lt
