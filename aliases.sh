@@ -23,3 +23,4 @@ alias gco='git checkout'
 # wip noh
 # tweak prompt 17q
 # rebind ue9
+# cleanup 1e2
