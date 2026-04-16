@@ -41,3 +41,4 @@ alias gp='git pull'
 # alias 14j
 # add fzf mzm
 # alias xb2
+# wip yzw
