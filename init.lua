@@ -31,3 +31,4 @@ vim.opt.relativenumber = true
 # tweak prompt t3h
 # tweak prompt hvn
 # keymap 9lt
+# cleanup 5ua
