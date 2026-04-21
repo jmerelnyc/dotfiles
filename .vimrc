@@ -30,3 +30,4 @@ set incsearch
 # tweak prompt cwo
 # alias kd1
 # rebind tzm
+# rebind 7ho
